@@ -43,7 +43,7 @@ lib/
 │   └── settings_screen.dart
 └── widgets/media_card.dart
 =======
-# FilmDolabı
+# İzlemeRehberi
 Film, dizi, belgesel ve spor programı keşfetme ve izleme takibi uygulaması.
 
 ## Grup: Dune

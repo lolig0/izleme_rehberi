@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # İzleme Rehberi
 
 Film ve dizi keşfetme, kişisel liste oluşturma ve izleme takibi amacıyla Flutter ve Dart kullanılarak geliştirilen mobil uygulama.
@@ -41,3 +42,29 @@ lib/
 │   ├── watchlist_screen.dart
 │   └── settings_screen.dart
 └── widgets/media_card.dart
+=======
+# FilmDolabı
+Film, dizi, belgesel ve spor programı keşfetme ve izleme takibi uygulaması.
+
+## Grup: Dune
+- Esma Çolak (esroyy)
+- Sultan Doğan (sultandn)
+- Berfin Kurnaz (lolig0)
+
+## Özellikler
+Listeleme, arama, filtreleme, detay, favoriler, izleme listesi, puan ve not, açık/koyu tema.
+Aşama 1 örnek veri kullanır; veriler uygulama kapanınca silinir.
+
+## Teknolojiler
+Flutter, Dart. Planlanan: http (TMDB), provider, sqflite, path, shared_preferences, cached_network_image.
+
+## Çalıştırma
+1. `git clone https://github.com/lolig0/izleme_rehberi`
+2. `cd izleme_rehberi`
+3. `flutter create . --project-name izleme_rehberi` (platform klasörleri yoksa)
+4. `flutter pub get`
+5. `flutter run`
+
+## Kaynaklar
+Flutter dokümantasyonu; yapay zekâ asistanı (başlangıç kodları).
+>>>>>>> 36125ae (Proje dosyalari eklendi)

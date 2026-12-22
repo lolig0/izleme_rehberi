@@ -42,8 +42,8 @@ lib/
 │   ├── watchlist_screen.dart
 │   └── settings_screen.dart
 └── widgets/media_card.dart
-=======
-# İzlemeRehberi
+
+# İzleme_Rehberi
 Film, dizi, belgesel ve spor programı keşfetme ve izleme takibi uygulaması.
 
 ## Grup: Dune
@@ -67,4 +67,3 @@ Flutter, Dart. Planlanan: http (TMDB), provider, sqflite, path, shared_preferenc
 
 ## Kaynaklar
 Flutter dokümantasyonu; yapay zekâ asistanı (başlangıç kodları).
->>>>>>> 36125ae (Proje dosyalari eklendi)

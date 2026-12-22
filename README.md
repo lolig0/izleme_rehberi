@@ -5,7 +5,7 @@ Film ve dizi keşfetme, kişisel liste oluşturma ve izleme takibi amacıyla Flu
 ## Grup Bilgileri
 - **Grup Adı:** Dune
 - **Üyeler:**
-  - Esma ÇOLAK— 240508027 — "@esroyy"
+  - Esma ÇOLAK— 240508027 — `@esroyy`
   - Sultan DOĞAN — 242601034 — `@sultandn`
   - Berfin KURNAZ — 242601033 — `@lolig0`
 

@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 # İzleme Rehberi
 
 Film ve dizi keşfetme, kişisel liste oluşturma ve izleme takibi amacıyla Flutter ve Dart kullanılarak geliştirilen mobil uygulama.
